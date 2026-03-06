@@ -197,7 +197,7 @@ Difficulty is calculated automatically based on the number of chords:
 
 Displays the full ukulele song library organized by difficulty level (Easy, Medium, Hard). Songs are automatically sorted alphabetically and include quick access to edit, delete, and external links.
 
-![Main Library View](screenshots/UkuleleLibraryFrontPage_top.png)
+![Main Library View](UkuleleLibraryFrontPage_top.png)
 
 ---
 
@@ -207,7 +207,7 @@ Displays the full ukulele song library organized by difficulty level (Easy, Medi
 
 Users can add a song by entering the title, artist, number of chords, and a link. The application validates the input before sending it to the backend.
 
-![Add Song Form](screenshots/UkuleleLibraryFrontPage_default.png)
+![Add Song Form](UkuleleLibraryFrontPage_default.png)
 
 ---
 
@@ -215,7 +215,7 @@ Users can add a song by entering the title, artist, number of chords, and a link
 
 Clicking **Edit** opens an inline editing form where users can update song details. The form includes labeled fields for clarity.
 
-![Edit Song Form](screenshots/UkuleleLibraryFrontPage_Edit.png)
+![Edit Song Form](UkuleleLibraryFrontPage_Edit.png)
 
 ---
 
@@ -227,7 +227,7 @@ Songs are automatically categorized based on the number of chords:
 * **Medium** (5–8 chords)
 * **Hard** (9+ chords)
 
-![Difficulty Sections](screenshots/UkuleleLibraryFrontPage_bottom.png)
+![Difficulty Sections](UkuleleLibraryFrontPage_bottom.png)
 
 ---
 
@@ -236,3 +236,4 @@ Songs are automatically categorized based on the number of chords:
 Sage Etling
 
 Built as a full-stack learning project using FastAPI and JavaScript.
+
